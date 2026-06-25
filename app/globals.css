@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --teal: #0E4A47;
+  --cream: #E5DDD0;
+  --burnt: #C75A21;
+  --mustard: #D89B2A;
+}
+
+html, body {
+  background: #FBF9F5;
+  color: #062423;
+  font-feature-settings: "ss01", "cv11";
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-teal text-cream-50 px-5 py-3 font-medium hover:bg-teal-600 transition shadow-soft;
+}
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl border border-teal/20 bg-white text-teal px-5 py-3 font-medium hover:bg-cream-100 transition;
+}
+.btn-accent {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-burnt text-white px-5 py-3 font-medium hover:bg-burnt-600 transition;
+}
+.card {
+  @apply rounded-2xl bg-white border border-teal/10 shadow-soft;
+}
+.input {
+  @apply w-full rounded-xl border border-teal/15 bg-white px-4 py-2.5 outline-none focus:ring-2 focus:ring-teal/30 transition;
+}
+.label {
+  @apply text-sm font-medium text-teal-700 mb-1.5 block;
+}
+.badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+/* Logo isotipo Leven (SVG inline) */
+.logo-mark { width: 28px; height: 28px; }
